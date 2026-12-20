@@ -1,5 +1,7 @@
 # alteration-mapper
 
+> **Archived.** This code now lives in [mineral-screening/quicklook](https://github.com/DmitriyChumachenko-work/mineral-screening/tree/main/quicklook), next to the DEM-based screening it complements. This repository is kept read-only for reference.
+
 **Screen a region for hydrothermal alteration, the surface footprint of many gold and copper
 deposits, from free Sentinel-2 imagery.** The tool computes clay and iron-oxide band ratios,
 removes vegetation, water, clouds and snow, combines the ratios into one prospectivity score and
